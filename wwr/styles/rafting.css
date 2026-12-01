@@ -211,6 +211,7 @@ h1 {
 
 iframe {
     max-width: 100%;
+    border: none;
 }
 
 .form-item {
