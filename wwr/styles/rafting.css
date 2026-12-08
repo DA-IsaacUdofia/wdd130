@@ -68,19 +68,19 @@ p {
 
 }
 
+.hero article img {
+    float: right;
+    width: 125px;
+    height: auto;
+    padding-top: 12px;
+}
+
 h2 {
     width: 100%;
     padding: 16px;
     text-align: center;
     background-color: var(--primary-color);
     color: var(--text-color-2);
-}
-
-.hero article img {
-    float: right;
-    width: 125px;
-    height: auto;
-    padding-top: 12px;
 }
 
 footer {
@@ -167,14 +167,6 @@ section {
     padding: 0.55rem;
     cursor: pointer;
 
-}
-
-.trips-history-content {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 10px;
-    align-items: center;
-    padding: 10px;
 }
 
 .adventure-gallery {
@@ -309,8 +301,10 @@ button {
     margin-top: 1rem;
     border: none;
     border-radius: 1.5rem;
-    font-size: 1.2rem;
+    font-size: 1.3rem;
     cursor: pointer;
+    font-family: inherit;
+    font-weight: bold;
 }
 
 button:hover,
@@ -362,9 +356,13 @@ button:focus-visible {
     height: auto;
 }
 
+.trips-table {
+    border: 2px solid var(--accent-color);
+}
+
 table {
     border-collapse: collapse;
-    border: none;
+    /* border: 1px solid var(--accent-color); */
     letter-spacing: 1.7px;
     width: 100%;
 }
@@ -453,14 +451,79 @@ thead tr {
     font-size: large;
 }
 
-/* 
-.trips-contact-us-content a {
-    padding-bottom: 20px;
-    justify-self: center;
-} */
-
-.trips-contact-us-content button {
-    width: 100%;
-    padding: 0.85rem;
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--secondary-color);
+    color: var(--text-color-2);
+    border: none;
+    text-decoration: none;
+    border-radius: 1.5rem;
+    font-weight: bold;
+    font-size: 1.2rem;
     cursor: pointer;
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: var(--accent-color);
+}
+
+.trips-history-contact a {
+    /* padding-top: 12px; */
+    width: 100%;
+    padding: 0.55rem;
+    cursor: pointer;
+}
+
+.trips-history-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    align-items: center;
+    padding: 10px;
+}
+
+.trips-history img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 8px;
+}
+
+.index-hero p {
+    position: absolute;
+    bottom: 200px;
+    left: 30px;
+    right: 30px;
+    padding: 20px;
+    border: 1px solid var(--accent-color);
+    text-align: center;
+    opacity: 0.8;
+    background-color: var(--primary-color);
+    color: var(--text-color-2);
+    margin: 0 0;
+}
+
+.index-hero {
+    position: relative;
+    max-width: 1024px;
+    width: 100%;
+    margin: auto;
+    border: 2px solid var(--accent-color);
+}
+
+.index-hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.index-hero h1 {
+    position: absolute;
+    top: 1px;
+    width: 100%;
+    padding: 16px;
+    opacity: 0.8;
+    background-color: var(--primary-color);
+    color: var(--text-color-2);
 }
