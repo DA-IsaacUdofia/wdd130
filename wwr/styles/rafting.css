@@ -473,11 +473,14 @@ thead tr {
     background-color: var(--accent-color);
 }
 
+.trips-contact-us-content a {
+    width: 100%;
+    padding: 0.65rem;
+}
+
 .trips-history-contact a {
-    /* padding-top: 12px; */
     width: 100%;
     padding: 0.55rem;
-    cursor: pointer;
 }
 
 .trips-history-content {
